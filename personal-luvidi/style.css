@@ -20,3 +20,8 @@
 .medsoc:hover {
     transform: translateY(-2px);
 }
+
+.typing {
+    border-right: 2px solid white;
+    width: fit-content;
+}

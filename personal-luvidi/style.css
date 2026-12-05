@@ -4,13 +4,13 @@
     background-repeat: no-repeat;
     background-attachment: fixed;
     min-height: 500px;
-    color: white;
 }
 
 .glass {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.25);
+    background-color: color-mix(in srgb, var(--bs-bg-body) 60%, transparent);
 }
 
 .medsoc {
